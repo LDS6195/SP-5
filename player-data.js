@@ -247,10 +247,10 @@
       "source": "Wikidata / Wikimedia Commons"
     },
     "Donald Trump": {
-      "title": "Donald%20Trump%20%28Buffalo%29.jpg",
-      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Donald_Trump_(Buffalo).jpg?width=320",
-      "pageUrl": "http://commons.wikimedia.org/wiki/Special:FilePath/Donald%20Trump%20%28Buffalo%29.jpg",
-      "source": "Wikidata / Wikimedia Commons"
+      "title": "Donald Trump official portrait.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Donald_Trump_official_portrait.jpg/500px-Donald_Trump_official_portrait.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Donald_Trump_official_portrait.jpg",
+      "source": "White House / Wikimedia Commons"
     },
     "John F. Kennedy": {
       "title": "John%20F.%20Kennedy%2C%20White%20House%20color%20photo%20portrait.jpg",
